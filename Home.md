@@ -1,1 +1,1 @@
-Welcome to the extractor wiki!
+请选择相关目录查看
